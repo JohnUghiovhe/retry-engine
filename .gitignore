@@ -1,7 +1,12 @@
-.env
-node_modules
-dist
+# Environment variables
+
+# Build
+node_modules/
+dist/
+
+# Database
 data/
 data/*.sqlite
-data/*.sqlite-wal
-data/*.sqlite-shm
+data/*.sqlite-wal*
+data/*.sqlite-shm*
+config.bat
